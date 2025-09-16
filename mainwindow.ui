@@ -40,7 +40,7 @@
          <item>
           <widget class="QRadioButton" name="radioButton_3">
            <property name="text">
-            <string>台中</string>
+            <string>臺中</string>
            </property>
           </widget>
          </item>
